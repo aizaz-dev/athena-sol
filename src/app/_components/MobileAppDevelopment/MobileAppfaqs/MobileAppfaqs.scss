@@ -1,0 +1,137 @@
+@import "../../../Styles/app.scss";
+
+.main-ai-faqs-1 {
+    background-color: $primary-color;
+    width: 100%;
+
+    @include xldisplay {
+        padding: 100px 0px;
+    }
+
+    @include display {
+        padding: 100px 0px;
+    }
+
+    .main_ai_Faqs {
+        cursor: pointer;
+        padding-bottom: 8rem;
+        padding-top: 5rem;
+        max-width: 1600px;
+        margin: 0px auto;
+        padding: 0px 80px;
+
+        @include laptop {
+            padding: 0px 60px;
+        }
+
+        @include tablet {
+            padding: 0px 40px;
+        }
+
+        @include mobile {
+            padding: 20px;
+        }
+
+
+        .AiFaqs_wrapper {
+            display: flex;
+            height: auto;
+            width: 100%;
+            justify-content: center;
+            align-items: center;
+            margin-top: 20px;
+
+
+            .data {
+                width: 100%;
+
+
+
+                .item {
+                    transition: all 0.5s ease;
+                    color: $light-color-2;
+                    background-color: transparent;
+                    background-image: linear-gradient(180deg, #FFFFFF 17%, #FFFFFF 100%);
+                    border-radius: 5px 5px 5px 5px;
+                    box-shadow: $box-shadow;
+
+                    display: flex;
+                    justify-content: space-between;
+                    font-family: $primary-family;
+                    font-weight: 600;
+                    margin-top: 30px;
+
+                    h2 {
+                        padding: 15px 15px 15px 15px;
+                        color: black;
+                        border-radius: 5px 5px 0px 0px;
+
+                        @include tablet {
+                            font-size: 11px;
+                        }
+
+
+
+                        @include mobile {
+                            font-size: 9px;
+                        }
+
+                        @include smobile {
+                            // padding: 0px;
+                            font-size: 9px;
+                        }
+                    }
+
+                    span {
+                        color: $light-color-2;
+                        font-size: 20px;
+                        margin-right: 20px;
+                        align-self: center;
+                    }
+                }
+
+                .item:hover {
+                    color: $light-color;
+                    background-color: transparent;
+                    // background-image: linear-gradient(192deg, #FF87FA 17%, #AF3CFF 100%);
+                    background: $secondary-color;
+                    border-radius: 5px 5px 0px 0px;
+                }
+
+
+
+                .content {
+                    color: $secondary-color;
+                    max-height: 0;
+                    overflow: hidden;
+                    transition: all 0.5s ease;
+                }
+
+                .show {
+                    height: auto;
+                    font-family: $primary-family;
+                    background-color: $light-color;
+                    border-style: solid;
+                    border-width: 2px 2px 2px 2px;
+                    // border-color:$faqs-color;
+                    border-color: $secondary-color;
+                    border-radius: 0px 0px 5px 5px;
+                    padding: 15px;
+
+                    @include tablet {
+                        font-size: 10px;
+                    }
+
+                    @include mobile {
+                        font-size: 8px;
+                    }
+                }
+
+                .show:hover {
+                    box-shadow: $box-shadow;
+
+                }
+            }
+        }
+    }
+}

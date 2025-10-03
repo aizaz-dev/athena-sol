@@ -1,0 +1,356 @@
+@import '../../../Styles/app.scss';
+@import '../../../Styles/media.scss';
+@import '../../../Styles/reset.scss';
+@import '../../../Styles/variable.scss';
+@import '../../../Styles/app.scss';
+
+
+
+.main-container{
+    background: $gradient-primary;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+
+    // Beautiful animated background pattern with warm colors
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: radial-gradient(circle at 80% 20%, rgba(65, 28, 14, 0.06) 0%, transparent 50%),
+                    radial-gradient(circle at 20% 80%, rgba(139, 69, 19, 0.06) 0%, transparent 50%);
+        pointer-events: none;
+        z-index: 1;
+        animation: personalizeBackgroundFloat 30s ease-in-out infinite;
+    }
+
+.main {
+    max-width: 1400px;
+    margin: auto;
+    width: 100%;
+    padding: 8rem 4rem;
+    position: relative;
+    z-index: 2;
+  
+
+    @include laptop{
+        padding: 6rem 3rem;
+    }
+
+    @include tablet {
+        padding: 5rem 2rem;
+    }
+
+    @include mobile{
+        padding: 4rem 1.5rem;
+    }
+
+    // Style the heading component
+    h1, h2 {
+        background: $gradient-text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        font-family: $primary-family;
+        font-size: $font-size-h1;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 3rem;
+        position: relative;
+        line-height: $line-height-tight;
+
+        // Add subtle glow effect
+        &::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100%;
+            height: 100%;
+            background: $gradient-text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            filter: blur(25px);
+            opacity: 0.2;
+            z-index: -1;
+        }
+
+        @include laptop {
+            font-size: $font-size-h1-laptop;
+        }
+
+        @include tablet {
+            font-size: $font-size-h1-tablet;
+        }
+
+        @include mobile {
+            font-size: $font-size-h1-mobile;
+        }
+    }
+
+    .btn {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 1.2rem;
+        margin-bottom: 4rem;
+
+        @include mobile {
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+
+        button {
+            color: $light-color;
+            background: $glass-background;
+            backdrop-filter: $backdrop-blur;
+            border: $glass-border;
+            border-radius: 2.5rem;
+            font-size: $font-size-btn;
+            font-weight: 500;
+            padding: 1rem 2rem;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            font-family: $primary-family;
+            position: relative;
+            overflow: hidden;
+            box-shadow: $box-shadow;
+
+            // Beautiful gradient overlay
+            &::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background: $gradient-secondary;
+                opacity: 0;
+                transition: opacity 0.3s ease;
+                border-radius: 2.5rem;
+            }
+
+            // Shimmer effect
+            &::after {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: -100%;
+                width: 100%;
+                height: 100%;
+                background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+                transition: left 0.5s;
+            }
+
+            &:hover, &:focus, &.active {
+                background: $gradient-secondary;
+                box-shadow: 0 12px 40px rgba(65, 28, 14, 0.25);
+                transform: translateY(-3px) scale(1.02);
+                color: $white-text;
+                border-color: rgba(65, 28, 14, 0.5);
+
+                &::after {
+                    left: 100%;
+                }
+            }
+
+            @include mobile {
+                font-size: $font-size-btn-lg;
+                padding: 1rem 2rem;
+            }
+        }
+    }
+
+    .textWithPic {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 4rem;
+
+        @include laptop {
+            flex-direction: column;
+            gap: 3rem;
+        }
+
+        @include mobile {
+            gap: 2rem;
+        }
+
+        .text {
+            flex: 1;
+            max-width: 50%;
+
+            @include laptop {
+                max-width: 100%;
+                text-align: center;
+            }
+
+            h2 {
+                background: $gradient-text;
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+                font-family: $primary-family;
+                font-size: $font-size-h2;
+                font-weight: 600;
+                margin-bottom: 1.5rem;
+                text-align: left;
+                line-height: $line-height-tight;
+
+                @include laptop {
+                    text-align: center;
+                    font-size: $font-size-h2-laptop;
+                }
+
+                @include mobile {
+                    font-size: $font-size-h2-mobile;
+                }
+            }
+
+            h5 {
+                color: $light-color;
+                font-family: $primary-family;
+                font-size: $font-size-h5;
+                font-weight: 600;
+                margin-bottom: 1rem;
+
+                @include mobile {
+                    font-size: $font-size-h5;
+                }
+            }
+
+            p {
+                font-family: $primary-family;
+                font-size: $font-size-base;
+                font-weight: 400;
+                line-height: $line-height-relaxed;
+                color: $light-color-2;
+                margin-bottom: 2rem;
+
+                @include laptop {
+                    text-align: center;
+                }
+
+                @include mobile {
+                    font-size: $font-size-base-mobile;
+                    line-height: $line-height-normal;
+                }
+            }
+
+            button {
+                padding: 1.2rem 2.5rem;
+                background: $gradient-secondary;
+                border: none;
+                border-radius: 2.5rem;
+                color: $white-text;
+                font-family: $primary-family;
+                font-weight: 600;
+                font-size: $font-size-btn-lg;
+                cursor: pointer;
+                transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+                box-shadow: $box-shadow-glow;
+                position: relative;
+                overflow: hidden;
+
+                // Shimmer effect
+                &::before {
+                    content: '';
+                    position: absolute;
+                    top: 0;
+                    left: -100%;
+                    width: 100%;
+                    height: 100%;
+                    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+                    transition: left 0.5s;
+                }
+
+                &:hover {
+                    transform: translateY(-4px) scale(1.02);
+                    box-shadow: 0 15px 50px rgba(65, 28, 14, 0.3);
+                    background: $gradient-secondary;
+
+                    &::before {
+                        left: 100%;
+                    }
+                }
+
+                @include mobile {
+                    font-size: $font-size-btn;
+                    padding: 1rem 2rem;
+                }
+            }
+        }
+
+        .img {
+            flex: 1;
+            max-width: 50%;
+            position: relative;
+
+            @include laptop {
+                max-width: 80%;
+            }
+
+            @include tablet {
+                max-width: 100%;
+            }
+
+            img {
+                width: 100%;
+                height: auto;
+                border-radius: 2rem;
+                box-shadow: 0 15px 60px rgba(30, 41, 59, 0.12);
+                transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+
+                &:hover {
+                    transform: scale(1.03) rotate(1deg);
+                    box-shadow: 0 25px 80px rgba(65, 28, 14, 0.2);
+                }
+
+                @include mobile{
+                    margin-top: 0;
+                }
+            }
+
+            // Beautiful glow effect around image
+            &::after {
+                content: '';
+                position: absolute;
+                top: -15px;
+                left: -15px;
+                right: -15px;
+                bottom: -15px;
+                background: linear-gradient(135deg, rgba(65, 28, 14, 0.08), rgba(90, 40, 24, 0.08));
+                border-radius: 2.5rem;
+                z-index: -1;
+                opacity: 0;
+                transition: opacity 0.4s ease;
+            }
+
+            &:hover::after {
+                opacity: 1;
+            }
+        }
+    }
+}
+}
+
+// Enhanced animations
+@keyframes personalizeBackgroundFloat {
+    0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    25% {
+        transform: translateY(-8px) rotate(0.3deg);
+    }
+    50% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    75% {
+        transform: translateY(5px) rotate(-0.3deg);
+    }
+}

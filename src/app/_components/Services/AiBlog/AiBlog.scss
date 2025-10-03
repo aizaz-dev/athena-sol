@@ -1,0 +1,220 @@
+@import '../../../Styles/app.scss';
+@import '../../../Styles/media.scss';
+@import '../../../Styles/reset.scss';
+@import '../../../Styles/variable.scss';
+@import '../../../Styles/app.scss';
+
+.aiBlog_container {
+    width: 100%;
+    padding-top:5rem;
+    padding-bottom: 5rem;
+    background-color: $primary-color;
+
+    .blogs-box {
+        max-width: 1600px;
+        width: 100%;
+        margin: 0px auto;
+        display: flex;
+        flex-direction: row;
+        align-items: flex-end;
+        padding: 0px 80px;
+
+        @include laptop {
+            padding: 0px 60px;
+        }
+
+        @include tablet {
+            padding: 0px 40px;
+        }
+
+        @include mobile {
+            padding: 20px;
+        }
+
+        @include tablet {
+            flex-direction: column;
+        }
+
+        h2 {
+            font-family: $primary-family;
+            font-size: 30px;
+            font-weight: 500;
+            line-height: 36px;
+            letter-spacing: 0.9px;
+            margin-bottom: 10px;
+
+            @include laptop{
+                font-size: 25px;
+            }
+
+            @include tablet{
+                font-size: 20px;
+            }
+        }
+
+        .box_1 {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            padding-right: 15px;
+            padding-left: 15px;
+
+            .box-img {
+                width: 100%;
+                filter: hue-rotate(100deg);
+            }
+
+
+
+            .box-text {
+                padding: 20px 40px 40px;
+
+                span {
+                    font-family:$primary-family;
+                    font-size: 8px;
+                    font-weight: 600;
+                    display: flex;
+                    align-items: center;
+
+                }
+
+                h6 {
+                    font-family:$primary-family;
+                    font-size: 24px;
+                    font-weight: 700;
+                    line-height: 40px;
+                    color: $light-color-2;
+
+                    @include tablet {
+                        font-size: 15px;
+                    }
+
+                    @include mobile {
+                        font-size: 12px;
+                    }
+                }
+
+                p {
+                    color: $light-color-2;
+                    text-align: left;
+                    margin: 20px 0px 0px 0px;
+                    font-family:$primary-family;
+                    font-size: 15px;
+                    line-height: 26px;
+
+                    @include tablet {
+                        font-size: 10px;
+                    }
+
+                    @include mobile {
+                        font-size: 8px;
+                    }
+
+                }
+
+                a {
+                    color: $light-color-2;
+                }
+            }
+        }
+
+        // part 2 
+
+
+        .box-2 {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+
+
+
+            .artical-1 {
+                display: flex;
+                flex-direction: row;
+                width: 100%;
+                background-color:$light-color;
+                // box-shadow: 0px 0px 5px 0px $light-color-2;
+        box-shadow: $box-shadow;
+
+                border-radius: 5px 5px 5px 5px;
+                margin: 0px 0px 25px 0px;
+                align-items: center;
+
+                .artical-img {
+                    width: 35%;
+                    img {
+                        width: 100%;
+                    }
+
+                }
+
+                .artical-text {
+                    width: 50%;
+
+                    h4 {
+                        font-family:$primary-family;
+                        font-size: 16px;
+                        font-weight: 600;
+
+                        @include tablet {
+                            font-size: 14px;
+                        }
+
+                        @include mobile {
+                            font-size: 12px;
+                        }
+                    }
+                }
+            }
+        }
+
+        .artical-text {
+            width: 60%;
+            margin-left: 30px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+
+
+            h6 {
+                font-family:$primary-family;
+                font-size: 16px;
+                font-weight: 600;
+
+                @include tablet {
+                    font-size: 9px;
+                }
+
+                @include mobile {
+                    font-size: 7px;
+                }
+            }
+
+            p {
+                font-size: 10px;
+                font-family:$primary-family;
+                font-size: 14px;
+                font-weight: 400;
+                line-height: 20px;
+
+                @include tablet {
+                    font-size: 9px;
+                }
+
+                @include mobile {
+                    font-size: 7px;
+                }
+            }
+
+            a {
+                padding: 10px 0px 0px 0px;
+                font-family:$primary-family;
+                font-size: 12px;
+                display: inline;
+                color: $secondary-color;
+            }
+
+
+        }
+
+    }
+}

@@ -1,0 +1,28 @@
+@import '../../Styles/app.scss';
+@import '../../Styles/media.scss';
+@import '../../Styles/reset.scss';
+@import '../../Styles/variable.scss';
+
+
+.main-Technology{
+    width: 100%;
+    padding: 30px 0px;
+    .Tech-Text{
+        padding: 40px;
+        h1{
+            color: #000037;
+            font-family: "Poppins", Sans-serif;
+            font-size: 26px;
+            font-weight: 500;
+            line-height: 36px;
+            letter-spacing: 0.9px;
+        }
+        p{
+            color: #72749F;
+            font-family: "Titillium Web", Sans-serif;
+            font-size: 12px;
+            font-weight: 400;
+            line-height: 25px;
+        }
+    }
+}

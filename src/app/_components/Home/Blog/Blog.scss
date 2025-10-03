@@ -1,0 +1,191 @@
+@import "../../../Styles/app.scss";
+@import "../../../Styles/media.scss";
+@import "../../../Styles/reset.scss";
+@import "../../../Styles/variable.scss";
+@import "../../../Styles/app.scss";
+.main-container-first {
+  background-color: $primary-color;
+  width: 100%;
+  .main_container {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0px auto;
+    padding: 0px 80px;
+    width: 100%;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+
+    @include laptop {
+      padding: 0px 60px;
+    }
+
+    @include tablet {
+      padding: 0px 40px;
+    }
+
+    @include mobile {
+      padding: 0px 20px;
+    }
+
+    .blogs-box {
+      display: flex;
+      flex-direction: row;
+
+      @include laptop {
+        flex-direction: column;
+      }
+
+      .box_1 {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        padding-right: 15px;
+        padding-left: 15px;
+
+        .box-img {
+          width: 100%;
+        }
+
+        .box-text {
+          padding: 10px 10px 10px;
+
+          span {
+            font-family: $primary-family;
+            font-size: $font-size-xs;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+          }
+
+          h2 {
+            font-family: $primary-family;
+            font-size: $font-size-h4;
+            font-weight: 700;
+            line-height: $line-height-tight;
+            color: $light-color;
+
+            @include tablet {
+              font-size: $font-size-h5;
+            }
+
+            @include mobile {
+              font-size: $font-size-h6;
+            }
+          }
+
+          p {
+            color: $light-color-3;
+            text-align: left;
+            margin: 20px 0px 0px 0px;
+            font-size: $font-size-sm;
+            line-height: $line-height-normal;
+
+            @include tablet {
+              font-size: $font-size-xs;
+            }
+
+            @include mobile {
+              font-size: $font-size-xs;
+            }
+          }
+
+          a {
+            padding: 23px 0px 0px 0px;
+            font-family: $primary-family;
+            color: $light-color-2;
+            background-color: $secondary-color;
+            font-size: $font-size-sm;
+          }
+        }
+      }
+
+      // part 2
+
+      .box-2 {
+        width: 70%;
+        display: flex;
+        flex-direction: column;
+
+        @include laptop {
+          width: 100%;
+        }
+
+        @include tablet {
+          display: none;
+        }
+
+        .artical-1 {
+          display: flex;
+          flex-direction: row;
+          width: 100%;
+          background-color: $card-background;
+          box-shadow: $box-shadow;
+          border-radius: 5px 5px 5px 5px;
+          margin: 0px 0px 25px 0px;
+          align-items: center;
+
+          .artical-img {
+            width: 35%;
+
+            img {
+              width: 100%;
+            }
+          }
+
+          .artical-text {
+            width: 50%;
+
+            h2 {
+              font-family: $primary-family;
+              font-size: $font-size-base;
+              font-weight: 600;
+              line-height: $line-height-tight;
+
+              @include tablet {
+                font-size: $font-size-sm;
+              }
+
+              @include mobile {
+                font-size: $font-size-xs;
+              }
+            }
+          }
+        }
+      }
+
+      .artical-text {
+        width: 60%;
+        margin-left: 30px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        font-family: $primary-family;
+        font-size: $font-size-base;
+        font-weight: 600;
+
+        p {
+          font-family: $primary-family;
+          font-size: $font-size-sm;
+          font-weight: 400;
+          line-height: $line-height-normal;
+
+          @include tablet {
+            font-size: $font-size-xs;
+          }
+
+          @include mobile {
+            font-size: $font-size-xs;
+          }
+        }
+
+        a {
+          padding: 10px 0px 0px 0px;
+          font-family: $primary-family;
+          font-size: $font-size-sm;
+          display: inline;
+          color: $light-color-2;
+          background-color: $secondary-color;
+        }
+      }
+    }
+  }
+}

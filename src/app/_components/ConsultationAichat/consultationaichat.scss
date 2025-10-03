@@ -1,0 +1,79 @@
+@import '../../Styles//app.scss';
+.Ai-chat-container {
+    width: 100%;
+    background-image: url('/public/languges-bg.webp');
+    background-color: $primary-color;
+    background-size: cover;
+    background-position: center;
+    height: auto;
+    padding: 80px 0px;
+    padding: 80px 0px;
+
+    .ai-chat-box {
+        max-width: 1600px;
+        margin: 0px auto;
+        padding: 0px 80px;
+        width: 100%;
+
+        @include laptop {
+            padding: 0px 60px;
+        }
+
+        @include tablet {
+            padding: 0px 40px;
+        }
+
+        @include mobile {
+            padding: 0px 20px;
+        }
+
+        h2 {
+            color: $light-color;
+            font-family:$primary-family;
+            font-size: 36px;
+            font-weight: 500;
+            line-height: 41px;
+            padding-bottom: 15px;
+
+            @include laptop {
+                font-size: 25px;
+            }
+
+            @include tablet {
+                font-size: 20px;
+            }
+
+            @include mobile {
+                font-size: 15px;
+            }
+        }
+
+
+        .ai-chat-images {
+            display: flex;
+            flex-wrap: wrap;
+            width: 100%;
+            gap: 40px 50px;
+            padding: 10px;
+            justify-content: center;
+
+            img {
+                object-fit: contain;
+                filter: drop-shadow(0px 0px 5px black);
+                // object-fit: cover;
+                width: 100px;
+            }
+            .strapi_img{
+                width: 200px;
+            }
+            .sanity_img{
+                width: 200px;
+            }                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
+            .ghost_img{
+                width: 200px;
+            }
+
+
+        }
+    }
+}

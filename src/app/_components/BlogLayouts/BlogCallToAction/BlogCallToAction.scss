@@ -1,0 +1,118 @@
+@import "../../../Styles/app.scss";
+
+.blog-cta {
+  width: 100%;
+  padding: 60px 0;
+  
+  &.primary {
+    background-color: $primary-color;
+  }
+  
+  &.secondary {
+    background-color: $secondary-color;
+  }
+  
+  &.light {
+    background-color: $light-color;
+    
+    .cta-paragraph, .cta-link:not(.secondary) {
+      color: $primary-color;
+    }
+  }
+  
+  .cta-container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 16px;
+    
+    @media (min-width: 640px) {
+      padding: 0 80px;
+    }
+  }
+  
+  .cta-content {
+    &.center {
+      text-align: center;
+      margin: 0 auto;
+    }
+    
+    &.left {
+      text-align: left;
+    }
+    
+    &.right {
+      text-align: right;
+    }
+    
+    &.width-narrow {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    
+    &.width-medium {
+      max-width: 800px;
+      margin: 0 auto;
+      
+      @media (min-width: 768px) {
+        width: 70%;
+      }
+    }
+    
+    &.width-wide {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+  }
+  
+  .cta-paragraphs {
+    margin: 20px 0;
+    font-family: $font-sans;
+    font-weight: normal;
+    color: $light-color;
+    
+    .cta-paragraph {
+      margin: 10px 0;
+      font-size: 16px;
+      line-height: 1.6;
+      
+      @media (min-width: 768px) {
+        font-size: 18px;
+      }
+      
+      &:nth-child(2) {
+        margin: 40px 0;
+      }
+    }
+  }
+  
+  .cta-link {
+    color: $secondary-color;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    
+    &:hover {
+      color: $light-color;
+    }
+    
+    &.standalone {
+      display: inline-block;
+      padding: 8px 16px;
+      margin: 10px;
+      border: 1px solid $secondary-color;
+      border-radius: 4px;
+      
+      &:hover {
+        background-color: $secondary-color;
+        color: $primary-color;
+      }
+    }
+  }
+  
+  .cta-links {
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+} 

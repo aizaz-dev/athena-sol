@@ -1,0 +1,94 @@
+@import '../../../Styles/app.scss';
+@import '../../../Styles/media.scss';
+@import '../../../Styles/reset.scss';
+@import '../../../Styles/variable.scss';
+@import '../../../Styles/app.scss';
+
+.company_banner_container {
+    width: 100%;
+    background-image: url('/company/company.jpg');
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0px; 
+    background-color: $primary-color;
+    background-blend-mode: multiply;
+    background-repeat: no-repeat;
+ 
+
+    .company_banner {
+        max-width: 1600px;
+        margin: 0px auto;
+        padding: 0px 80px;
+
+        @include laptop {
+            padding: 0px 60px;
+        }
+
+
+        @include tablet {
+            padding: 0px 40px;
+        }
+
+        @include mobile {
+            padding: 0px 20px;
+        }
+
+        .company_text {
+            width: 60%;
+
+            @include tablet {
+                width: 100%;
+            }
+
+            h1 {
+                color: $light-color;
+                font-family: $primary-family;
+                font-size: $font-size-hero;
+                font-weight: 500;
+                line-height: $line-height-tight;
+
+                @include laptop {
+                    font-size: $font-size-hero-laptop;
+                }
+
+                @include tablet {
+                    font-size: $font-size-hero-tablet;
+                }
+
+                @include mobile {
+                    font-size: $font-size-hero-mobile;
+                }
+            }
+
+            .para {
+                color: $light-color;
+                font-family: $primary-family;
+                font-size: $font-size-lead;
+                font-weight: 400;
+                width: 80%;
+                line-height: $line-height-normal;
+
+                @include laptop {
+                    font-size: $font-size-lead-laptop;
+                }
+
+                @include tablet {
+                    font-size: $font-size-lead-tablet;
+                }
+
+                @include mobile {
+                    font-size: $font-size-lead-mobile;
+                }
+
+                @include xtablet {
+                    width: 100%;
+                }
+            }
+
+
+        }
+
+
+    }
+}

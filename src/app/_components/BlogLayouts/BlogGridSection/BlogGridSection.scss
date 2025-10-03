@@ -1,0 +1,256 @@
+@import "../../../Styles/app.scss";
+
+.blog-grid-section {
+  width: 100%;
+  padding: 40px 0;
+  
+  &.primary {
+    background-color: $primary-color;
+  }
+  
+  &.secondary {
+    background-color: $secondary-color;
+  }
+  
+  &.light {
+    background-color: $light-color;
+    
+    .grid-title, .grid-subtitle, .grid-description {
+      color: $primary-color;
+    }
+    
+    .post-title, .post-category {
+      color: $primary-color;
+    }
+  }
+  
+  // Header Styles
+  .grid-header {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 16px;
+    text-align: center;
+    margin-bottom: 30px;
+    
+    @media (min-width: 640px) {
+      padding: 0 80px;
+    }
+    
+    .grid-subtitle {
+      font-family: $font-sans;
+      font-size: 15px;
+      font-weight: 500;
+      color: $light-color;
+      margin-bottom: 10px;
+      
+      @media (min-width: 768px) {
+        font-size: 17px;
+      }
+    }
+    
+    .grid-title {
+      font-family: $font-sans;
+      font-size: 24px;
+      font-weight: 600;
+      color: $light-color;
+      margin-bottom: 15px;
+      
+      @media (min-width: 768px) {
+        font-size: 30px;
+      }
+    }
+    
+    .grid-description {
+      font-size: 15px;
+      font-weight: normal;
+      color: $light-color;
+      max-width: 800px;
+      margin: 0 auto;
+      
+      @media (min-width: 768px) {
+        font-size: 17px;
+      }
+    }
+  }
+  
+  // Grid Layout Styles
+  .posts-grid {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 16px;
+    display: grid;
+    gap: 20px;
+    
+    @media (min-width: 640px) {
+      padding: 0 80px;
+    }
+    
+    // Column variations
+    &.columns-1 {
+      grid-template-columns: 1fr;
+    }
+    
+    &.columns-2 {
+      grid-template-columns: 1fr;
+      
+      @media (min-width: 640px) {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    
+    &.columns-3 {
+      grid-template-columns: 1fr;
+      
+      @media (min-width: 640px) {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      
+      @media (min-width: 1024px) {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+    
+    &.columns-4 {
+      grid-template-columns: 1fr;
+      
+      @media (min-width: 640px) {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      
+      @media (min-width: 1024px) {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+    
+    // Layout variations
+    &.layout-asymmetric {
+      @media (min-width: 1024px) {
+        grid-template-columns: 2fr 1fr;
+        
+        &.columns-3, &.columns-4 {
+          grid-template-columns: 2fr 1fr 1fr;
+        }
+        
+        .item-0 {
+          grid-row: span 2;
+          
+          .post-title {
+            font-size: 24px;
+          }
+        }
+      }
+    }
+    
+    &.layout-masonry {
+      @media (min-width: 768px) {
+        .item-1, .item-4, .item-7 {
+          margin-top: 40px;
+        }
+      }
+    }
+    
+    // Image styles
+    &.rounded-images {
+      .post-image-wrapper {
+        border-radius: 12px;
+      }
+    }
+  }
+  
+  // Post Item Styles
+  .grid-item {
+    position: relative;
+    
+    .post-link {
+      text-decoration: none;
+      color: $light-color;
+      display: block;
+      
+      &:hover {
+        .post-title {
+          color: $secondary-color;
+        }
+        
+        .post-image {
+          transform: scale(1.05);
+        }
+      }
+    }
+    
+    .mobile-arrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      font-size: 1.875rem;
+      color: $light-color;
+      
+      @media (min-width: 768px) {
+        display: none;
+      }
+    }
+    
+    .post-image-wrapper {
+      position: relative;
+      overflow: hidden;
+      
+      .post-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.3s ease;
+        
+        @media (max-width: 767px) {
+          &.desktop-only {
+            display: none;
+          }
+        }
+      }
+      
+      .image-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+        z-index: 1;
+      }
+    }
+    
+    .post-content {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 16px;
+      z-index: 2;
+      text-align: center;
+      
+      .post-category {
+        display: inline-block;
+        border: 1px solid $light-color;
+        font-family: $font-sans;
+        font-size: 11px;
+        font-weight: normal;
+        padding: 0 2px;
+        margin-bottom: 8px;
+      }
+      
+      .post-title {
+        font-family: $font-sans;
+        font-size: 17px;
+        font-weight: normal;
+        color: $light-color;
+        width: 90%;
+        margin: 0 auto;
+        transition: color 0.3s ease;
+        
+        @media (min-width: 640px) {
+          font-size: 18px;
+        }
+        
+        @media (min-width: 768px) {
+          font-size: 20px;
+        }
+      }
+    }
+  }
+} 

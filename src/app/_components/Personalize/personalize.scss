@@ -1,0 +1,104 @@
+@import '../../Styles/app.scss';
+@import '../../Styles/media.scss';
+@import '../../Styles/reset.scss';
+@import '../../Styles/variable.scss';
+
+.main {
+    width: 100%;
+    padding: 30px;
+
+    h3 {
+        color: #000037;
+        font-family: "Poppins", Sans-serif;
+        font-size: 26px;
+        font-weight: 500;
+        line-height: 36px;
+        letter-spacing: 0.9px;
+
+        @include laptop{
+            font-size: 24px;
+        }
+
+        @include tablet{
+            font-size: 22px;
+        }
+
+        @include mobile{
+            font-size: 20px;
+        }
+    }
+
+    .btn {
+        button {
+            color: #FFFFFF;
+            background-color: transparent;
+            background-image: linear-gradient(192deg, #FF87FA 17%, #AF3CFF 100%);
+            border-radius: 13px 1px 13px 1px;
+            margin: 10px;
+            padding: 5px;
+            font-size: 12px;
+        }
+    }
+
+    .textWithPic {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+
+       
+
+        .text {
+            width: 50%;
+            padding: 15px;
+
+             @include tablet{
+            width: 100%;
+        }
+
+            h5 {
+                font-family: 'Titillium Web';
+                font-size: 28px;
+                font-weight: 400;
+                line-height: 18px;
+                letter-spacing: 0em;
+                text-align: left;
+                color: #000037;
+                font-family: 'Poppins';
+                margin-bottom: 25px !important;
+            }
+
+            p {
+                font-family: 'Titillium Web';
+                font-size: 14px;
+                font-weight: 400;
+                line-height: 28px;
+                letter-spacing: 0em;
+                text-align: left;
+                color: #72749F;
+                margin-bottom: 25px !important;
+            }
+
+            button {
+                padding: 8px 24px;
+                background: linear-gradient(49.19deg, #AF3CFF 2.33%, #FF87FA 97.94%);
+                border-radius: 4px;
+                color: #ffffff;
+                font-family: "Titillium Web", Sans-serif;
+                font-weight: 500;
+            }
+        }
+
+        .img {
+            width: 50%;
+            @include tablet{
+                width: 100%;
+            }
+
+            img {
+                width: 100%;
+            }
+        }
+    }
+
+}

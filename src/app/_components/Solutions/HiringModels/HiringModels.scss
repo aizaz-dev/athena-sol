@@ -1,0 +1,107 @@
+@import "../../../Styles/app.scss";
+@import "../../../Styles/media.scss";
+@import "../../../Styles/reset.scss";
+@import "../../../Styles/variable.scss";
+@import "../../../Styles/app.scss";
+
+.HiringModels-container {
+  width: 100%;
+  padding: 5rem 0px;
+  background-color: $primary-color;
+
+  .ai-ecperince {
+    max-width: 1600px;
+    width: 100%;
+    padding: 0px 80px;
+    margin: 0px auto;
+
+    @include laptop {
+      font-size: 30px;
+      padding: 0px 60px;
+    }
+
+    @include xtablet {
+      font-size: 20px;
+      padding: 0px 40px;
+    }
+
+    @include mobile {
+      padding: 0px 20px;
+    }
+  }
+}
+
+.HiringModels-boxes {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 30px 20px;
+  margin-bottom: 30px;
+
+  @include xtablet {
+    flex-wrap: wrap;
+  }
+
+  .HiringModels_card {
+    box-shadow: $box-shadow;
+    transition: all 0.5s ease;
+    padding: 30px 10px 30px 30px;
+    width: 100%;
+    height: auto;
+    background-color: #000037;
+
+    .ai-card-img {
+      width: 64px;
+      height: auto;
+      margin-left: 15px;
+
+      // img {
+      //   width: 80%;
+        
+      // }
+      img {
+        width: 80%;
+        filter: hue-rotate(100deg);
+      }
+      
+    }
+
+    .ai-card-text {
+      padding: 15px;
+      padding-bottom: 20px;
+
+      h3 {
+        margin-bottom: 10px;
+        color: $light-color;
+        font-family: $primary-family;
+        font-size: 20px;
+        font-weight: 500;
+        @include laptop {
+          font-size: 16px;
+        }
+      }
+
+      .list {
+        list-style-type: disc;
+        list-style-position: inside;
+
+        li {
+          font-size: 18px;
+          padding: 5px;
+          color: $light-color-2;
+        }
+      }
+    }
+  }
+
+  .HiringModels_card:hover {
+    border: 2px solid $secondary-color;
+    border-radius: 5px 5px 5px 5px;
+  }
+}
+
+.boxes {
+  width: 100%;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}

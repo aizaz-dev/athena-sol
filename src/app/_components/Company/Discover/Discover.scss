@@ -1,0 +1,55 @@
+@import '../../../Styles/app.scss';
+@import '../../../Styles/media.scss';
+@import '../../../Styles/reset.scss';
+@import '../../../Styles/variable.scss';
+@import '../../../Styles/app.scss';
+
+.discover_container {
+    max-width: 1600px;
+    margin: 80px auto;
+    padding: 0px 80px;
+    box-sizing: border-box;
+
+    @include laptop {
+        padding: 0px 60px;
+    }
+
+    @include xtablet {
+        padding: 0px 40px;
+    }
+
+    @include mobile {
+        padding: 0px 20px;
+    }
+
+    .discover_text {
+        h2 {
+            color: $light-color-2;
+            font-family: $primary-family;
+
+            font-size: 36px;
+            font-weight: 500;
+            line-height: 41px;
+            margin-top: 10px;
+        }
+
+        .discover_para {
+            color: $light-color-2;
+            font-family: $primary-family;
+            font-size: 18px;
+            font-weight: 400;
+            margin-top: 20px;
+            width: 95%;
+        }
+    }
+}
+
+
+
+h1 {
+    color: #000037;
+    font-family: $primary-family;
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 41px;
+}

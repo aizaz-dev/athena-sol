@@ -1,0 +1,110 @@
+@import '../../../Styles/app.scss';
+@import '../../../Styles/media.scss';
+@import '../../../Styles/reset.scss';
+@import '../../../Styles/variable.scss';
+@import '../../../Styles/app.scss';
+
+
+
+.main_Augment {
+    width: 100%;
+    height: auto;
+    background-image: url('/solutions/solutions.jpg');
+    background-color: $primary-color;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 100px 0;
+
+    // background-position: center;
+
+        .Augment-headings{
+            max-width: 1600px;
+            margin: 0px auto;
+            width: 100%;
+            color: $light-color;
+            // bottom: 10px;
+            padding: 0px 80px;
+
+            @include laptop {
+                padding: 0px 60px;
+            }
+
+            @include tablet {
+                padding: 0px 40px;
+            }
+
+            @include mobile {
+                padding: 20px;
+            }
+
+
+
+            .Augment-text {
+                width: 48%;
+
+                @include laptop {
+                    width: 100%;
+
+                }
+
+
+
+                h1 {
+                    color:$light-color;
+                    font-family:$primary-family;
+                    font-size: 53px;
+                    font-weight: 500;
+                    line-height: 1;
+
+
+                    @include laptop {
+                        font-size: 40px;
+                    }
+
+                    @include xlaptop {
+                        font-size: 32px;
+                    }
+
+                }
+
+                p {
+                    color:$light-color-2;
+                    font-size: 20px;
+                    font-family: $primary-family;
+                    font-weight: 400;
+                    line-height: 30px;
+                    margin: 45px 0px;
+
+                    @include laptop {
+                        font-size: 18px;
+                        margin: 30px 0px;
+                    }
+
+                    @include xlaptop {
+                        font-size: 14px;
+                    }
+                }
+
+                .Augment_btn {
+                    color: $light-color;
+                    background-color: $secondary-color;
+                    line-height: 1;
+                    font-size: 13px;
+                    border-radius: 3px;
+                    text-align: center;
+                    transition: all .3s;
+                    font-family: $primary-family;
+                    font-weight: 500;
+                    padding: 12px 20px 12px 20px;
+                }
+
+                // .Augment_btn:hover {
+                //     background-color: $light-color;
+                //     color: $faqs-color;
+                // }
+
+            }
+
+        }
+
+    }

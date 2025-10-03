@@ -1,0 +1,103 @@
+@import '../../../Styles/app.scss';
+@import '../../../Styles/media.scss';
+@import '../../../Styles/reset.scss';
+@import '../../../Styles/variable.scss';
+@import '../../../Styles/app.scss';
+
+
+
+
+.bg-color{
+    background-color: $primary-color;
+
+.Company_Team_Container {
+    max-width: 1600px;
+    width: 100%;
+    margin:0px auto;
+    box-sizing: border-box;
+    padding: 0px 80px;
+    padding-top: 80px;
+
+    @include laptop {
+        padding: 0px 60px;
+    }
+
+    @include xtablet {
+        padding: 0px 40px;
+    }
+
+    @include mobile {
+        padding: 0px 20px;
+    }
+
+    p{
+        color: $light-color-2;
+        font-family:$primary-family;
+        font-size: 18px;
+        font-weight: 400;
+        margin-bottom: 30px;
+    }
+
+    .Company_Team_Gallery{
+        display: grid;
+       grid-template-columns: auto auto auto;
+        gap: 30px 30px;
+        padding: 4px;
+
+        @include xtablet{
+            grid-template-columns: auto;
+        }
+    }
+
+    .Compnay_Team_data {
+       width: 100%;
+
+       .compnay_img{
+        width: 375px;
+
+        @include xlaptop{
+         
+
+        }
+
+            img {
+                height: auto;
+                width: 100%;
+                border: none;
+                border-radius: 0;
+                box-shadow: none;
+            }
+        };
+     
+            h2 {
+                color: $light-color;
+                font-family:$primary-family;
+                font-size: 24px;
+                font-weight: 500;
+                margin-top: 20px;
+            }
+    
+            h4 {
+                color: $light-color;
+                font-family:$primary-family;
+                font-size: 16px;
+                font-weight: 400;
+            }
+        }
+       }
+
+    }
+
+       
+
+      
+  
+
+
+
+
+
+
+
+
+

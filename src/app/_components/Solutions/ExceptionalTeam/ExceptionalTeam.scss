@@ -1,0 +1,158 @@
+@import '../../../Styles/app.scss';
+@import '../../../Styles/media.scss';
+@import '../../../Styles/reset.scss';
+@import '../../../Styles/variable.scss';
+@import '../../../Styles/app.scss';
+
+
+.ExceptionalTeam-container {
+    width: 100%;
+    height: auto;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    background-color: $primary-color;
+
+
+
+    .ExceptionalTeam {
+        max-width: 1600px;
+        margin: 0px auto;
+        padding: 0px 80px;
+        display: flex;
+        align-items: baseline;
+        flex-direction: row;
+        gap: 40px 70px;
+
+
+        @include laptop {
+            flex-direction: column;
+            padding: 0px 60px;
+        }
+
+        @include xtablet {
+            padding: 0px 40px;
+        }
+
+        @include mobile {
+            padding: 0px 20px;
+        }
+
+        .ExceptionalTeam-content {
+            width: 50%;
+
+            @include laptop {
+                width: 100%;
+            }
+
+            .para_1 {
+                color:$light-color-2;
+                font-family: $primary-family;
+                font-size: 18px;
+                font-weight: 400;
+                line-height: 30px;
+            }
+
+            .para_2 {
+                color: $light-color-2;
+                font-family: $primary-family;
+                font-size: 18px;
+                font-weight: 400;
+                line-height: 30px;
+                margin-top: 30px;
+            }
+
+
+            .ExceptionalTeam-btn {
+                font-family: $primary-family;
+                font-weight: 500;
+                background-color: $secondary-color;
+                border-style: solid;
+                border: none;
+                padding: 8px 15px;
+                color: $light-color;
+                margin-top: 30px;
+                transition: all .3s;
+            }
+            // .ExceptionalTeam-btn:hover{
+            //     background-color: $light-color;
+            //     color: $faqs-color;
+            // }
+
+        }
+
+
+        .ExceptionalTeam-Form {
+            padding: 0px 20px 20px 20px;
+            background-color: $light-color-2;
+            height: auto;
+            width: 48%;
+            border-radius: 15px;
+
+            @include laptop {
+                width: 98%;
+            }
+
+            p {
+                color:$light-color-2;
+                font-size: 20px;
+                font-weight: 800;
+                font-family: $primary-family;
+                padding-top: 30px;
+            }
+
+            .form {
+
+                width: 100%;
+
+                .input {
+                    display: block;
+                    width: 100%;
+                    padding: 10px;
+                    margin: 20px 5px;
+                    border-radius: 10px;
+                }
+
+                input{
+                    padding: 10px;
+                    margin: 0px 5px;
+                }
+                textarea {
+                    display: block;
+                    width: 100%;
+                    padding: 10px;
+                    margin: 10px 5px;
+                    border-radius: 10px;
+                }
+
+
+
+
+                span {
+                    display: inline-block;
+                    color:$secondary-color;
+                    font-family: $primary-family;
+                }
+            }
+
+            .form-btn {
+                font-family: $primary-family;
+                width: fit-content;
+                font-weight: 500;
+                background-color: $secondary-color;
+                border-style: solid;
+                border: none;
+                padding: 8px 12px;
+                color: $light-color;
+                margin-top: 20px;
+                border-radius: 3px;
+                transition: all .3s;
+            }
+            // .form-btn:hover {
+            //     background-color: $light-color;
+            //     color: $faqs-color;
+            // }
+
+        }
+    }
+
+}

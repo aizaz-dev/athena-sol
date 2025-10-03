@@ -1,0 +1,39 @@
+@import '../../../Styles/app.scss';
+@import '../../../Styles/media.scss';
+@import '../../../Styles/reset.scss';
+@import '../../../Styles/variable.scss';
+@import '../../../Styles/app.scss';
+
+
+.main-Technology {
+    width: 100%;
+    padding: 30px 0px;
+    margin-top: 4rem;
+    margin-bottom: 4rem;
+  
+
+
+    
+
+    .Tech-Text {
+        padding: 40px;
+        max-width: 1600px;
+        margin: auto;
+
+        p {
+            color: $light-color-3;
+            font-family: $primary-family;
+            font-size: $font-size-lg;
+            font-weight: 400;
+            line-height: $line-height-relaxed;
+
+            @include tablet {
+                font-size: $font-size-base;
+            }
+
+            @include mobile {
+                font-size: $font-size-base-mobile;
+            }
+        }
+    }
+}

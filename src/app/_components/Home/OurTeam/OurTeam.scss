@@ -1,0 +1,80 @@
+@import '../../../Styles/app.scss';
+@import '../../../Styles/media.scss';
+@import '../../../Styles/reset.scss';
+@import '../../../Styles/variable.scss';
+@import '../../../Styles/app.scss';
+
+.main-conainer {
+    max-width: 1600px;
+    width: 100%;
+    margin: 0px auto;
+    padding: 0px 80px;
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+
+    @include laptop{
+        padding: 0px 60px;
+    }
+
+    @include tablet {
+        padding: 0px 40px;
+    }
+
+    @include mobile{
+        padding: 0px 20px;
+    }
+
+
+
+    .team {
+        width: 100%;
+        
+
+      
+        .card {
+            text-align: center;
+            border-radius: 10px 10px 10px 10px;
+            padding: 15px 15px 15px 15px;
+            box-shadow: $box-shadow;
+            width: 100%;
+            transition: all 0.5s ease-in-out;
+
+
+            .card-text {
+                padding: 40px;
+
+                h6 {
+                    color: $light-color;
+                    font-family: $primary-family;
+                    font-size: $font-size-h4;
+                    font-weight: 500;
+                    line-height: $line-height-tight;
+
+                    @include mobile {
+                        font-size: $font-size-h4-mobile;
+                    }
+                }
+
+                p {
+                    color: $light-color-3;
+                    font-family: $primary-family;
+                    font-size: $font-size-base;
+                    font-weight: 400;
+                    line-height: $line-height-normal;
+
+                    @include mobile {
+                        font-size: $font-size-base-mobile;
+                    }
+                }
+            }
+        }
+
+        .card:hover {
+            box-shadow: $box-shadow-hover;
+
+
+        }
+
+
+    }
+}

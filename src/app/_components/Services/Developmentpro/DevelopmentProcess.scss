@@ -1,0 +1,409 @@
+@import '../../../Styles/app.scss';
+@import '../../../Styles/media.scss';
+@import '../../../Styles/reset.scss';
+@import '../../../Styles/variable.scss';
+
+.development-process-main{
+    width: 100%;
+    padding: 6rem 0;
+    background: linear-gradient(135deg, $primary-color 0%, rgba(218, 218, 210, 0.95) 100%);
+    position: relative;
+    overflow: hidden;
+
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: 
+            radial-gradient(circle at 20% 20%, rgba(79, 70, 229, 0.03) 0%, transparent 50%),
+            radial-gradient(circle at 80% 80%, rgba(220, 38, 38, 0.03) 0%, transparent 50%);
+        pointer-events: none;
+    }
+
+    .development-process-container{
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        width: 100%;
+        position: relative;
+        z-index: 1;
+
+        @include laptop {
+            padding: 0 1.5rem;
+        }
+
+        @include tablet {
+            padding: 0 1rem;
+        }
+
+        .process-header {
+            text-align: center;
+            margin-bottom: 4rem;
+
+            .process-subtitle {
+                font-size: $font-size-lg;
+                color: $light-color;
+                margin-top: 1rem;
+                max-width: 600px;
+                margin-left: auto;
+                margin-right: auto;
+                line-height: 1.6;
+                opacity: 0.9;
+
+                @include laptop {
+                    font-size: $font-size-base-laptop;
+                }
+
+                @include tablet {
+                    font-size: $font-size-base;
+                }
+            }
+        }
+
+        .process-timeline {
+            position: relative;
+            max-width: 1000px;
+            margin: 0 auto;
+
+            .process-step {
+                // background: rgba(255, 255, 255, 0.95);
+                // backdrop-filter: blur(20px);
+                // border-radius: 20px;
+                padding: 2rem;
+                text-align: center;
+                // border: 1px solid rgba(255, 255, 255, 0.2);
+                // box-shadow: 0 12px 48px rgba(0, 0, 0, 0.08);
+                transition: all 0.3s ease;
+                position: relative;
+                overflow: hidden;
+
+                @include tablet {
+                    padding: 1.5rem;
+                    max-width: 400px;
+                }
+
+                .step-connector {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    margin-right: 2rem;
+                    position: relative;
+
+                    @include tablet {
+                        margin-right: 0;
+                        margin-bottom: 1.5rem;
+                    }
+
+                    .step-number {
+                        width: 60px;
+                        height: 60px;
+                        border-radius: 50%;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        color: white;
+                        font-weight: 700;
+                        font-size: 1.25rem;
+                        position: relative;
+                        z-index: 2;
+                        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+                        transition: all 0.3s ease;
+
+                        &:hover {
+                            transform: scale(1.1);
+                        }
+
+                        @include tablet {
+                            width: 50px;
+                            height: 50px;
+                            font-size: 1rem;
+                        }
+                    }
+
+                    .connector-line {
+                        width: 2px;
+                        height: 80px;
+                        background: linear-gradient(to bottom, rgba(79, 70, 229, 0.3), rgba(220, 38, 38, 0.3));
+                        margin-top: 1rem;
+                        position: relative;
+
+                        &::before {
+                            content: '';
+                            position: absolute;
+                            top: 0;
+                            left: 50%;
+                            transform: translateX(-50%);
+                            width: 4px;
+                            height: 100%;
+                            background: linear-gradient(to bottom, rgba(79, 70, 229, 0.1), rgba(220, 38, 38, 0.1));
+                            border-radius: 2px;
+                        }
+
+                        @include tablet {
+                            display: none;
+                        }
+                    }
+                }
+
+                .step-content {
+                    flex: 1;
+                    background: white;
+                    border-radius: 16px;
+                    padding: 2rem;
+                    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+                    border: 1px solid rgba(255, 255, 255, 0.2);
+                    backdrop-filter: blur(10px);
+                    transition: all 0.3s ease;
+                    position: relative;
+                    overflow: hidden;
+
+                    &::before {
+                        content: '';
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        right: 0;
+                        height: 4px;
+                        background: $gradient-secondary;
+                        opacity: 0.8;
+                    }
+
+                    @include tablet {
+                        padding: 1.5rem;
+                        max-width: 400px;
+                    }
+
+                    .step-icon {
+                        width: 60px;
+                        height: 60px;
+                        border-radius: 12px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        margin-bottom: 1.5rem;
+                        transition: all 0.3s ease;
+
+                        span {
+                            font-size: 1.5rem;
+                            transition: all 0.3s ease;
+                        }
+
+                        &:hover {
+                            transform: rotate(10deg) scale(1.1);
+                        }
+
+                        @include tablet {
+                            margin: 0 auto 1.5rem;
+                        }
+                    }
+
+                    .step-info {
+                        h3 {
+                            font-size: $font-size-h2;
+                            font-weight: 700;
+                            color: $light-color;
+                            margin-bottom: 0.5rem;
+                            background: $gradient-text;
+                            -webkit-background-clip: text;
+                            -webkit-text-fill-color: transparent;
+                            background-clip: text;
+
+                            @include laptop {
+                                font-size: calc(#{$font-size-h2} * 0.9);
+                            }
+
+                            @include tablet {
+                                font-size: $font-size-h3;
+                            }
+                        }
+
+                        h4 {
+                            font-size: $font-size-base;
+                            color: rgba(65, 28, 14, 0.7);
+                            margin-bottom: 1rem;
+                            font-weight: 500;
+                            font-style: italic;
+
+                            @include laptop {
+                                font-size: $font-size-base-laptop;
+                            }
+
+                            @include tablet {
+                                font-size: $font-size-sm;
+                            }
+                        }
+
+                        p {
+                            font-size: $font-size-base;
+                            color: $light-color;
+                            line-height: 1.7;
+                            margin-bottom: 1.5rem;
+                            opacity: 0.9;
+
+                            @include laptop {
+                                font-size: $font-size-base-laptop;
+                            }
+
+                            @include tablet {
+                                font-size: $font-size-sm;
+                            }
+                        }
+
+                        .step-features {
+                            display: flex;
+                            flex-wrap: wrap;
+                            gap: 0.5rem;
+
+                            .feature-tag {
+                                padding: 0.4rem 0.8rem;
+                                border: 1px solid;
+                                border-radius: 20px;
+                                font-size: $font-size-sm;
+                                font-weight: 500;
+                                background: rgba(255, 255, 255, 0.8);
+                                transition: all 0.3s ease;
+                                cursor: default;
+
+                                &:hover {
+                                    transform: translateY(-2px);
+                                    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                                }
+
+                                @include laptop {
+                                    font-size: calc(#{$font-size-sm} * 0.9);
+                                    padding: 0.3rem 0.6rem;
+                                }
+
+                                @include tablet {
+                                    font-size: 0.75rem;
+                                    padding: 0.25rem 0.5rem;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .process-cta {
+            margin-top: 4rem;
+            text-align: center;
+
+            .cta-content {
+                background: white;
+                border-radius: 20px;
+                padding: 3rem 2rem;
+                box-shadow: 0 12px 48px rgba(0, 0, 0, 0.1);
+                border: 1px solid rgba(255, 255, 255, 0.2);
+                backdrop-filter: blur(10px);
+                position: relative;
+                overflow: hidden;
+
+                &::before {
+                    content: '';
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    right: 0;
+                    height: 6px;
+                    background: $gradient-secondary;
+                }
+
+                @include tablet {
+                    padding: 2rem 1.5rem;
+                }
+
+                h3 {
+                    font-size: $font-size-h2;
+                    font-weight: 700;
+                    background: $gradient-text;
+                    -webkit-background-clip: text;
+                    -webkit-text-fill-color: transparent;
+                    background-clip: text;
+                    margin-bottom: 1rem;
+
+                    @include laptop {
+                        font-size: calc(#{$font-size-h2} * 0.9);
+                    }
+
+                    @include tablet {
+                        font-size: $font-size-h3;
+                    }
+                }
+
+                p {
+                    font-size: $font-size-lg;
+                    color: $light-color;
+                    margin-bottom: 2rem;
+                    opacity: 0.9;
+                    max-width: 500px;
+                    margin-left: auto;
+                    margin-right: auto;
+
+                    @include laptop {
+                        font-size: $font-size-base;
+                    }
+
+                    @include tablet {
+                        font-size: $font-size-base;
+                        margin-bottom: 1.5rem;
+                    }
+                }
+
+                .cta-button {
+                    background: $gradient-secondary;
+                    color: $white-text;
+                    font-family: $primary-family;
+                    font-size: $font-size-btn;
+                    font-weight: 600;
+                    padding: 1rem 2.5rem;
+                    border-radius: 12px;
+                    border: none;
+                    cursor: pointer;
+                    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+                    text-decoration: none;
+                    display: inline-block;
+                    position: relative;
+                    overflow: hidden;
+
+                    &::before {
+                        content: '';
+                        position: absolute;
+                        top: 0;
+                        left: -100%;
+                        width: 100%;
+                        height: 100%;
+                        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+                        transition: left 0.5s;
+                    }
+
+                    &:hover {
+                        transform: translateY(-3px) scale(1.05);
+                        box-shadow: 0 12px 24px rgba(124, 45, 18, 0.3);
+
+                        &::before {
+                            left: 100%;
+                        }
+                    }
+
+                    &:active {
+                        transform: translateY(-1px) scale(1.02);
+                    }
+
+                    @include laptop {
+                        font-size: $font-size-btn-laptop;
+                        padding: 0.9rem 2rem;
+                    }
+
+                    @include tablet {
+                        font-size: $font-size-btn-tablet;
+                        padding: 0.8rem 1.5rem;
+                    }
+                }
+            }
+        }
+    }
+}

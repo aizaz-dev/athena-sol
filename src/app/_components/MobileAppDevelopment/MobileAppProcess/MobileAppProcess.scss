@@ -1,0 +1,74 @@
+@import "../../../Styles//app.scss";
+.development-process-main{
+    width: 100%;
+    padding:80px 0px;
+    background-color: $primary-color;
+
+    .deveolpment-process{
+        max-width: 1600px;
+        margin:0px auto;
+        padding: 0px 80px;
+        width: 100%;
+
+        @include laptop{
+            padding: 0px 60px;
+        }
+
+        @include tablet {
+            padding: 0px 40px;
+        }
+
+        @include mobile{
+            padding: 0px 20px;
+        }
+
+        .deveolpment-grid{
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+           
+
+            @include xtablet{
+                grid-template-columns: auto auto;
+            }
+
+            .deveolpment-box_web{
+               margin-right: 40px;
+
+                .img_web{
+                    width: 50px;
+                    height: 50px;
+                }
+                span{
+                    color:$light-color-2;
+                    font-size: 1rem;
+                    margin: 10px 0px;
+                }
+                h2{
+                    color:$light-color;
+                    font-family:$primary-family;
+                    font-size: 16px;
+                    font-weight: 500;
+                    line-height: 22px;
+                    margin: 10px 0px;
+                }
+                p{
+                    color:$light-color-2;
+                    font-family:$primary-family;
+                    font-size: 15px;
+                    font-weight: 400;
+                    margin: 5px 0px;
+                    .button_click{
+                        color: $secondary-color;
+                    }
+
+                    @include tablet{
+                        display: none;
+                    }
+                }
+            }
+        }
+
+
+    
+    }
+}

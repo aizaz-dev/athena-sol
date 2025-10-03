@@ -1,0 +1,55 @@
+@import '../Styles/app.scss';
+@import '../Styles/media.scss';
+@import '../Styles/reset.scss';
+@import '../Styles/variable.scss';
+
+.main_container{
+    width: 100%;
+    margin-top: 20px;
+    background-image: url('/public/ourWorkbackground.webp');
+    padding: 40px;
+    .ourWork{
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+
+        .text-box{
+            width: 45%;
+            padding: 10px;
+            @include tablet{
+                width: 100%;
+            }
+            h4{
+                color: #000037;
+                font-family: "Poppins", Sans-serif;
+                font-size: 25px;
+                font-weight: 500;
+                line-height: 41px;
+                letter-spacing: 0.7px;
+            }
+            p{
+                color: #72749F;
+                font-family: "Titillium Web", Sans-serif;
+                font-size: 14px
+            }
+        }
+        .img-box{
+            display: flex;
+            width: 54%;
+            padding: 0px 40px;
+            @include tablet{
+                width: 100%;
+            }
+            img{
+                width: 30%;
+                height: 120px;
+                margin-right: 30px;
+            }
+            @include tablet{
+                width: 100%;
+                height: auto;
+            }
+        }
+
+    }
+}

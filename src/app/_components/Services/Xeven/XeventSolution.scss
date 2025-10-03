@@ -1,0 +1,105 @@
+@import "../../../Styles/app.scss";
+@import "../../../Styles/media.scss";
+@import "../../../Styles/reset.scss";
+@import "../../../Styles/variable.scss";
+@import "../../../Styles/app.scss";
+
+.xeven-cantainer {
+  width: 100%;
+  padding: 60px 0px;
+  background-color: $primary-color;
+
+  .xevent-boxes {
+    max-width: 1600px;
+    margin: 0px auto;
+    padding: 0px 80px;
+    width: 100%;
+
+    @include laptop {
+      padding: 0px 60px;
+    }
+    @include tablet {
+      padding: 0px 40px;
+    }
+
+    @include mobile {
+      padding: 0px 20px;
+    }
+
+    h2 {
+      color:$light-color;
+      font-family:$primary-family;
+      font-size: 36px;
+      font-weight: 500;
+      line-height: 41px;
+      margin-bottom: 30px;
+    }
+
+    .xeven-card {
+      width: 100%;
+      display: grid;
+      grid-template-columns: auto auto;
+      gap: 10;
+
+      @include xtablet {
+        grid-template-columns: auto;
+      }
+
+      .card {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        box-shadow: $box-shadow;
+        transition: all 0.5s ease;
+        margin: 0px 15px 20px 0px;
+        padding: 40px 20px 20px 20px;
+        gap: 10px 20px;
+
+        @include xtablet {
+          flex-direction: column;
+          gap: 20px;
+          align-items: start;
+        }
+
+        .img {
+
+          img {
+            border-style: solid;
+            border-width: 1px 1px 1px 1px;
+            border-color: $light-color-2;
+            transition-duration: 0.3s;
+            max-width: 200px;
+            min-width: 80px;
+            height: auto;
+            filter: hue-rotate(130deg);
+          }
+        }
+
+        .text {
+          margin-left: 15px;
+
+          h3 {
+            margin-bottom: 10px;
+            color: $light-color;
+            font-family: "Poppins", Sans-serif;
+            font-size: 20px;
+            font-weight: 500;
+          }
+
+          p {
+            color: $light-color-2;
+            font-family: "Titillium Web", Sans-serif;
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 25px;
+          }
+        }
+      }
+
+      .card:hover {
+        border: 2px solid $secondary-color;
+        border-radius: 5px 5px 5px 5px;
+      }
+    }
+  }
+}

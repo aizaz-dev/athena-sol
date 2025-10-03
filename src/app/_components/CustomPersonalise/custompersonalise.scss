@@ -1,0 +1,264 @@
+@import "../../Styles/app.scss";
+
+.main-container {
+    background-color: $primary-color;
+    width: 100%;
+
+    .main {
+        max-width: 1600px;
+        margin: auto;
+        width: 100%;
+        padding: 0px 80px;
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+
+        @include laptop {
+            padding: 0px 60px;
+        }
+
+        @include tablet {
+            padding: 0px 40px;
+        }
+
+        @include mobile {
+            padding: 0px 20px;
+        }
+
+        .btn {
+            margin: 2rem 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+
+            @include mobile {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            button {
+                background: $gradient-secondary;
+                color: $light-color;
+                font-family: $primary-family;
+                font-size: $font-size-btn;
+                font-weight: 600;
+                padding: 1rem 2rem;
+                border-radius: 8px;
+                border: none;
+                cursor: pointer;
+                transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+                position: relative;
+                overflow: hidden;
+                transform: none; // Remove skew
+
+                // Professional hover effect
+                &::before {
+                    content: '';
+                    position: absolute;
+                    top: 0;
+                    left: -100%;
+                    width: 100%;
+                    height: 100%;
+                    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+                    transition: left 0.5s;
+                }
+
+                &:hover {
+                    transform: translateY(-2px) scale(1.02);
+                    box-shadow: 0 12px 30px rgba(65, 28, 14, 0.25);
+
+                    &::before {
+                        left: 100%;
+                    }
+                }
+
+                &:active {
+                    transform: translateY(0) scale(0.98);
+                }
+
+                @include laptop {
+                    font-size: $font-size-btn-laptop;
+                    padding: 0.875rem 1.75rem;
+                }
+
+                @include tablet {
+                    font-size: $font-size-btn-tablet;
+                    padding: 0.75rem 1.5rem;
+                }
+
+                @include mobile {
+                    font-size: $font-size-btn-mobile;
+                    padding: 0.75rem 1.5rem;
+                    width: 100%;
+                }
+            }
+        }
+
+        .textWithPic {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+            margin-top: 3rem;
+
+            @include laptop {
+                flex-direction: column;
+                gap: 2rem;
+            }
+
+            .text {
+                flex: 1;
+                max-width: 50%;
+
+                @include laptop {
+                    max-width: 100%;
+                }
+
+                h2 {
+                    background: $gradient-text;
+                    -webkit-background-clip: text;
+                    -webkit-text-fill-color: transparent;
+                    background-clip: text;
+                    font-family: $primary-family;
+                    font-size: $font-size-h1;
+                    font-weight: 700;
+                    line-height: $line-height-tight;
+                    letter-spacing: -0.02em;
+                    margin-bottom: 1.5rem;
+                    position: relative;
+
+                    // Add subtle glow effect
+                    &::after {
+                        content: '';
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        width: 100%;
+                        height: 100%;
+                        background: $gradient-text;
+                        -webkit-background-clip: text;
+                        -webkit-text-fill-color: transparent;
+                        background-clip: text;
+                        filter: blur(20px);
+                        opacity: 0.3;
+                        z-index: -1;
+                    }
+
+                    @include laptop {
+                        font-size: $font-size-h1-laptop;
+                    }
+
+                    @include tablet {
+                        font-size: $font-size-h1-tablet;
+                    }
+
+                    @include mobile {
+                        font-size: $font-size-h1-mobile;
+                    }
+                }
+
+                p {
+                    color: $light-color-2;
+                    font-family: $primary-family;
+                    font-size: $font-size-base;
+                    font-weight: 400;
+                    line-height: $line-height-relaxed;
+                    margin-bottom: 2rem;
+
+                    @include laptop {
+                        font-size: $font-size-base-laptop;
+                    }
+
+                    @include tablet {
+                        font-size: $font-size-base-tablet;
+                    }
+
+                    @include mobile {
+                        font-size: $font-size-base-mobile;
+                    }
+                }
+
+                button {
+                    background: $gradient-secondary;
+                    color: $light-color;
+                    font-family: $primary-family;
+                    font-size: $font-size-btn;
+                    font-weight: 600;
+                    padding: 1rem 2rem;
+                    border-radius: 8px;
+                    border: none;
+                    cursor: pointer;
+                    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+                    position: relative;
+                    overflow: hidden;
+
+                    // Professional hover effect
+                    &::before {
+                        content: '';
+                        position: absolute;
+                        top: 0;
+                        left: -100%;
+                        width: 100%;
+                        height: 100%;
+                        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+                        transition: left 0.5s;
+                    }
+
+                    &:hover {
+                        transform: translateY(-2px) scale(1.02);
+                        box-shadow: 0 12px 30px rgba(65, 28, 14, 0.25);
+
+                        &::before {
+                            left: 100%;
+                        }
+                    }
+
+                    &:active {
+                        transform: translateY(0) scale(0.98);
+                    }
+
+                    @include laptop {
+                        font-size: $font-size-btn-laptop;
+                        padding: 0.875rem 1.75rem;
+                    }
+
+                    @include tablet {
+                        font-size: $font-size-btn-tablet;
+                        padding: 0.75rem 1.5rem;
+                    }
+
+                    @include mobile {
+                        font-size: $font-size-btn-mobile;
+                        padding: 0.75rem 1.5rem;
+                    }
+                }
+            }
+
+            .img {
+                flex: 1;
+                max-width: 50%;
+
+                @include laptop {
+                    max-width: 100%;
+                }
+
+                img {
+                    width: 100%;
+                    height: auto;
+                    border-radius: 12px;
+                    box-shadow: 0 20px 60px rgba(65, 28, 14, 0.15);
+                    transition: all 0.3s ease-out;
+
+                    &:hover {
+                        transform: translateY(-5px);
+                        box-shadow: 0 30px 80px rgba(65, 28, 14, 0.2);
+                    }
+
+                    @include mobile {
+                        margin-top: 1rem;
+                    }
+                }
+            }
+        }
+    }
+}

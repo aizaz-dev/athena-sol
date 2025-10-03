@@ -1,0 +1,378 @@
+@import "../../../Styles/app.scss";
+
+.modern-changing-section {
+  min-height: 100vh;
+  background: var(--color-bg-primary);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 6rem 0;
+
+  @include tablet {
+    min-height: auto;
+    padding: 4rem 0;
+  }
+
+  // Background Elements
+  .bg-elements {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+
+    .bg-grid {
+      position: absolute;
+      inset: 0;
+      background-image: 
+        linear-gradient(var(--color-border-light) 1px, transparent 1px),
+        linear-gradient(90deg, var(--color-border-light) 1px, transparent 1px);
+      background-size: 60px 60px;
+      opacity: 0.3;
+    }
+
+    .bg-glow {
+      position: absolute;
+      top: 20%;
+      right: 15%;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(65, 28, 14, 0.08) 0%, transparent 70%);
+      border-radius: 50%;
+      animation: pulse 8s ease-in-out infinite;
+
+      @include tablet {
+        width: 300px;
+        height: 300px;
+        top: 10%;
+        right: 10%;
+      }
+
+      @include mobile {
+        width: 200px;
+        height: 200px;
+        opacity: 0.5;
+      }
+    }
+  }
+
+  .container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    position: relative;
+    z-index: 2;
+    width: 100%;
+
+    @include laptop {
+      max-width: 1400px;
+      padding: 0 1.5rem;
+    }
+
+    @include tablet {
+      padding: 0 1rem;
+    }
+  }
+
+  .content-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8rem;
+    align-items: center;
+    min-height: 70vh;
+
+    @include laptop {
+      gap: 6rem;
+    }
+
+    @include tablet {
+      grid-template-columns: 1fr;
+      gap: 4rem;
+      text-align: center;
+      min-height: auto;
+    }
+  }
+
+  // Main Content Section
+  .main-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    .main-heading {
+      font-family: $primary-family;
+      font-size: clamp(3rem, 5vw, 4.5rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin-bottom: 2rem;
+      color: var(--color-text-primary);
+
+      .pre-title {
+        display: block;
+        font-size: 0.875rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--color-text-secondary);
+        margin-bottom: 1rem;
+        position: relative;
+
+        &::after {
+          content: '';
+          position: absolute;
+          bottom: -0.5rem;
+          left: 0;
+          width: 3rem;
+          height: 2px;
+          background: var(--gradient-brand-primary);
+        }
+
+        @include tablet {
+          &::after {
+            left: 50%;
+            transform: translateX(-50%);
+          }
+        }
+      }
+
+      .accent-text {
+        background: var(--gradient-brand-primary);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        display: block;
+        margin-top: 0.5rem;
+      }
+
+      @include mobile {
+        font-size: clamp(2.5rem, 8vw, 3rem);
+        margin-bottom: 1.5rem;
+      }
+    }
+
+    .description {
+      font-family: $font-sans;
+      font-size: clamp(1.125rem, 1.8vw, 1.25rem);
+      line-height: 1.6;
+      color: var(--color-text-secondary);
+      margin-bottom: 3rem;
+      max-width: 500px;
+      opacity: 0.9;
+
+      @include tablet {
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      @include mobile {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+      }
+    }
+
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      background: var(--gradient-brand-primary);
+      color: white;
+      padding: 1.25rem 3rem;
+      border-radius: 60px;
+      font-family: $font-sans;
+      font-weight: 600;
+      font-size: 1.1rem;
+      text-decoration: none;
+      transition: all 0.4s ease;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      overflow: hidden;
+      align-self: flex-start;
+
+      &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+        transition: left 0.6s;
+      }
+
+      &:hover {
+        transform: translateY(-3px);
+        box-shadow: var(--shadow-xl);
+
+        &::before {
+          left: 100%;
+        }
+      }
+
+      @include tablet {
+        align-self: center;
+      }
+
+      @include mobile {
+        width: 100%;
+        justify-content: center;
+        padding: 1rem 2rem;
+        font-size: 1rem;
+      }
+    }
+  }
+
+  // Services Showcase
+  .services-showcase {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+      width: 100%;
+      max-width: 500px;
+
+      @include mobile {
+        grid-template-columns: 1fr;
+        max-width: 300px;
+        gap: 1rem;
+      }
+    }
+
+    .service-item {
+      position: relative;
+      aspect-ratio: 1;
+      background: var(--color-bg-secondary);
+      border: 1px solid var(--color-border-light);
+      border-radius: 24px;
+      padding: 2rem;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      transition: all 0.4s ease;
+      overflow: hidden;
+
+      // Special positioning for modern asymmetric layout
+      &.item-1 {
+        grid-column: span 2;
+        aspect-ratio: 2/1;
+
+        @include mobile {
+          grid-column: span 1;
+          aspect-ratio: 1;
+        }
+      }
+
+      &.item-4 {
+        grid-column: span 2;
+        aspect-ratio: 2/1;
+
+        @include mobile {
+          grid-column: span 1;
+          aspect-ratio: 1;
+        }
+      }
+
+      .item-bg {
+        position: absolute;
+        inset: 0;
+        background: var(--gradient-brand-primary);
+        opacity: 0;
+        transition: opacity 0.4s ease;
+      }
+
+      .item-icon {
+        width: 3rem;
+        height: 3rem;
+        background: var(--color-hover-light);
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 1rem;
+        transition: all 0.4s ease;
+        position: relative;
+        z-index: 2;
+
+        img {
+          width: 1.5rem;
+          height: 1.5rem;
+          opacity: 0.7;
+          transition: all 0.4s ease;
+        }
+
+        @include mobile {
+          width: 2.5rem;
+          height: 2.5rem;
+          border-radius: 12px;
+
+          img {
+            width: 1.25rem;
+            height: 1.25rem;
+          }
+        }
+      }
+
+      .item-label {
+        font-family: $font-sans;
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: var(--color-text-primary);
+        position: relative;
+        z-index: 2;
+        transition: color 0.4s ease;
+
+        @include mobile {
+          font-size: 0.8rem;
+        }
+      }
+
+      &:hover {
+        transform: translateY(-8px);
+        box-shadow: var(--shadow-xl);
+        border-color: var(--color-border-medium);
+
+        .item-bg {
+          opacity: 0.03;
+        }
+
+        .item-icon {
+          background: rgba(255, 255, 255, 0.2);
+          transform: scale(1.1);
+
+          img {
+            opacity: 1;
+            filter: brightness(1.2);
+          }
+        }
+
+        .item-label {
+          color: var(--color-brand-primary);
+        }
+      }
+
+      @include mobile {
+        padding: 1.5rem;
+        border-radius: 20px;
+      }
+    }
+  }
+}
+
+// Modern animations
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.4;
+  }
+}

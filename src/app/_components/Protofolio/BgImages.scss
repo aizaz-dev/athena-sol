@@ -1,0 +1,65 @@
+@import '../../Styles/media.scss';
+@import '../../Styles/reset.scss';
+@import '../../Styles/variable.scss';
+
+.background-container {
+    background-color: $primary-color;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: auto;
+    padding: 80px 40px;
+    padding-bottom: 80px;
+
+    .background_box {
+        max-width: 1300px;
+        width: 100%;
+        margin: auto;
+        width: 100%;
+        // padding: 0px 80px;
+        @include display {
+        padding: 0px 80px;
+        }
+        @include xlaptop {
+        padding: 0px 80px;
+        }
+
+        @include laptop {
+            padding: 0px 60px;
+        }
+
+        @include xtablet {
+            padding: 0px 40px;
+        }
+
+        @include mobile {
+            padding: 0px 20px;
+        }
+    }
+
+    .background-text {
+    
+
+        h1 {
+            color: $light-color;
+            font-family:$primary-family;
+            font-size: 32px;
+            font-weight: 500;
+            text-transform: capitalize;
+            line-height: 55px;
+            width: 70%;
+
+            @include tablet{
+                width: 100%;
+            }
+
+            @include tablet{
+                font-size: 30px;
+            }
+
+            @include mobile{
+                font-size: 25px;
+            }
+        }
+    }
+}

@@ -1,0 +1,52 @@
+@import '../../../Styles/app.scss';
+@import '../../../Styles/media.scss';
+@import '../../../Styles/reset.scss';
+@import '../../../Styles/variable.scss';
+@import '../../../Styles/app.scss';
+
+.background-container {
+    background-image: url('/public/languges-bg (1).webp');
+    background-color: $primary-color;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: auto;
+    padding: 80px 40px;
+
+    .background_box {
+        max-width: 1600px;
+        margin: 0px auto;
+        width: 100%;
+        padding: 0px 80px;
+
+        @include laptop {
+            padding: 0px 60px;
+        }
+
+        @include xtablet {
+            padding: 0px 40px;
+        }
+
+        @include mobile {
+            padding: 0px 20px;
+        }
+    }
+
+    .background-text {
+    
+
+        h1 {
+            // color: #000037;
+            color: $light-color;
+            font-family: "Poppins", Sans-serif;
+            font-size: 40px;
+            font-weight: 700;
+            text-transform: capitalize;
+            line-height: 55px;
+
+            @include mobile{
+                font-size: 30px;
+            }
+        }
+    }
+}

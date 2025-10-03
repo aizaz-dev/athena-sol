@@ -1,0 +1,36 @@
+@import "../../../Styles/variable.scss";
+
+.sidebar-text {
+  margin-top: 8px;
+}
+
+.sidebar-description {
+  font-family: $font-sans;
+  font-size: 15px;
+  color: $light-color-2;
+  line-height: 1.6;
+}
+
+.sidebar-cta {
+  background-color: $secondary-color;
+  width: fit-content;
+  padding: 8px;
+  border-radius: 8px;
+  margin-top: 30px;
+  color: white;
+  font-family: $font-sans;
+  transition: background-color 0.3s ease;
+  
+  &:hover {
+    background-color: darken($secondary-color, 10%);
+  }
+  
+  a {
+    text-decoration: none;
+    color: inherit;
+    
+    p {
+      margin: 0;
+    }
+  }
+} 

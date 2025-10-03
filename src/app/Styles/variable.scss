@@ -1,0 +1,202 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+// === ATHENA SOLS DESIGN SYSTEM ===
+// Based on the beautiful dark brown & navy blue theme
+
+// 🎨 CSS Custom Properties for Global Access
+:root {
+  // Primary Brand Colors
+  --color-brand-primary: #411C0E;          // Dark brown (header, inspire, buttons)
+  --color-brand-secondary: #5A2818;        // Medium brown
+  --color-brand-tertiary: #6D3019;         // Lighter brown
+  
+  // Text Colors
+  --color-text-primary: #2C3E50;           // Navy blue (main headlines)
+  --color-text-secondary: #6B7280;         // Gray (subtext, descriptions)
+  --color-text-accent: #411C0E;            // Darkbrown (accent text)
+  --color-text-light: #9CA3AF;             // Light gray
+  --color-text-white: #FFFFFF;             // White text
+  
+  // Background Colors
+  --color-bg-primary: #FAFAFA;             // Very light gray (main background)
+  --color-bg-secondary: #FFFFFF;           // Pure white (cards, sections)
+  --color-bg-glass: rgba(255, 255, 255, 0.95); // Glass effect
+  --color-bg-overlay: rgba(0, 0, 0, 0.5);  // Dark overlays
+  
+  // Interactive States
+  --color-hover-light: rgba(65, 28, 14, 0.1);    // Light brown hover
+  --color-hover-medium: rgba(65, 28, 14, 0.2);   // Medium brown hover
+  --color-active: #2E1409;                        // Darker brown (active states)
+  
+  // Borders & Dividers
+  --color-border-light: rgba(65, 28, 14, 0.08);  // Very light brown border
+  --color-border-medium: rgba(65, 28, 14, 0.15); // Medium brown border
+  --color-border-dark: rgba(65, 28, 14, 0.3);    // Dark brown border
+  
+  // Gradients (Brown Theme)
+  --gradient-brand-primary: linear-gradient(135deg, #411C0E 0%, #5A2818 100%);
+  --gradient-brand-accent: linear-gradient(135deg, #411C0E 0%, #5A2818 50%, #6D3019 100%);
+  --gradient-text-accent: linear-gradient(135deg, #411C0E 0%, #5A2818 50%, #6D3019 100%);
+  
+  // Shadows
+  --shadow-sm: 0 1px 3px rgba(65, 28, 14, 0.1);
+  --shadow-md: 0 4px 15px rgba(65, 28, 14, 0.15);
+  --shadow-lg: 0 8px 25px rgba(65, 28, 14, 0.2);
+  --shadow-xl: 0 12px 40px rgba(65, 28, 14, 0.25);
+  --shadow-glow: 0 0 30px rgba(65, 28, 14, 0.3);
+  
+  // Status Colors (Harmonized with theme)
+  --color-success: #10B981;                // Emerald green
+  --color-warning: #F59E0B;                // Amber
+  --color-error: #EF4444;                  // Red
+  --color-info: #3B82F6;                   // Blue
+}
+
+// 🎯 SCSS Variables (Legacy Support)
+// Primary Brand Colors
+$color-brand-primary: var(--color-brand-primary);
+$color-brand-secondary: var(--color-brand-secondary);
+$color-brand-tertiary: var(--color-brand-tertiary);
+
+// Text Colors
+$color-text-primary: var(--color-text-primary);
+$color-text-secondary: var(--color-text-secondary);
+$color-text-accent: var(--color-text-accent);
+$color-text-light: var(--color-text-light);
+$color-text-white: var(--color-text-white);
+
+// Background Colors
+$color-bg-primary: var(--color-bg-primary);
+$color-bg-secondary: var(--color-bg-secondary);
+$color-bg-glass: var(--color-bg-glass);
+
+// Legacy Variables (for backward compatibility)
+$primary-color: #FAFAFA;                  // Main background
+$secondary-color: #411C0E;                // Dark brown accent
+$light-color: #2C3E50;                    // Navy blue text
+$light-color-2: #6B7280;                  // Gray text
+$light-color-3: #411C0E;                  // Brown accent text
+$white-text: #FFFFFF;
+$dark-color: #2C3E50;
+$text-color: $light-color;
+
+// Content & Card Backgrounds
+$content-bg: #411C0E;
+$card-background: rgba(255, 255, 255, 0.95);
+$card-background-hover: rgba(255, 255, 255, 1);
+
+// Borders
+$border-color: rgba(65, 28, 14, 0.15);
+
+// Gradients
+$gradient-primary: var(--gradient-brand-primary);
+$gradient-secondary: var(--gradient-brand-accent);
+$gradient-text: var(--gradient-text-accent);
+
+// Font families
+$primary-family: "Poppins", sans-serif;
+$font-sans: "Inter", sans-serif;
+$font-serif: "Georgia", serif;
+
+// 📏 Typography Scale
+// Heading Font Sizes
+$font-size-h1: 2.25rem;          // 36px - Main page titles
+$font-size-h2: 1.875rem;         // 30px - Section headings  
+$font-size-h3: 1.5rem;           // 24px - Subsection headings
+$font-size-h4: 1.25rem;          // 20px - Card titles
+$font-size-h5: 1.125rem;         // 18px - Small headings
+$font-size-h6: 1rem;             // 16px - Smallest headings
+
+// Body Text Font Sizes
+$font-size-base: 1rem;           // 16px - Base body text
+$font-size-lg: 1.125rem;         // 18px - Large body text
+$font-size-sm: 0.875rem;         // 14px - Small text
+$font-size-xs: 0.75rem;          // 12px - Extra small text
+
+// Button Font Sizes
+$font-size-btn-lg: 1rem;         // 16px - Large buttons
+$font-size-btn: 0.875rem;        // 14px - Regular buttons
+$font-size-btn-sm: 0.75rem;      // 12px - Small buttons
+
+// Special Use Cases
+$font-size-hero: 2.5rem;         // 40px - Hero sections
+$font-size-display: 2rem;        // 32px - Display text
+$font-size-lead: 1.25rem;        // 20px - Lead paragraphs
+
+// 📱 Responsive Typography
+// Laptop (1024px and below)
+$font-size-h1-laptop: 2rem;      // 32px
+$font-size-h2-laptop: 1.625rem;  // 26px
+$font-size-h3-laptop: 1.375rem;  // 22px
+$font-size-h4-laptop: 1.125rem;  // 18px
+$font-size-hero-laptop: 2.25rem; // 36px
+$font-size-display-laptop: 1.75rem; // 28px
+$font-size-lead-laptop: 1.125rem; // 18px
+$font-size-base-laptop: 0.875rem; // 14px
+
+// Tablet (768px and below)
+$font-size-h1-tablet: 1.75rem;   // 28px
+$font-size-h2-tablet: 1.5rem;    // 24px
+$font-size-h3-tablet: 1.25rem;   // 20px
+$font-size-h4-tablet: 1.125rem;  // 18px
+$font-size-hero-tablet: 2rem;    // 32px
+$font-size-display-tablet: 1.5rem; // 24px
+$font-size-lead-tablet: 1rem;    // 16px
+$font-size-base-tablet: 0.875rem; // 14px
+
+// Mobile (480px and below)
+$font-size-h1-mobile: 1.5rem;    // 24px
+$font-size-h2-mobile: 1.375rem;  // 22px
+$font-size-h3-mobile: 1.125rem;  // 18px
+$font-size-h4-mobile: 1rem;      // 16px
+$font-size-hero-mobile: 1.75rem; // 28px
+$font-size-display-mobile: 1.375rem; // 22px
+$font-size-lead-mobile: 0.875rem; // 14px
+$font-size-base-mobile: 0.875rem; // 14px
+
+// Line Heights
+$line-height-tight: 1.2;
+$line-height-normal: 1.5;
+$line-height-relaxed: 1.75;
+$line-height-loose: 2;
+
+// 🎭 Effects & Animations
+$box-shadow: var(--shadow-md);
+$box-shadow-hover: var(--shadow-lg);
+$box-shadow-card: var(--shadow-lg);
+$box-shadow-glow: var(--shadow-glow);
+
+// Glass Effects
+$backdrop-blur: blur(20px);
+$glass-border: 1px solid var(--color-border-light);
+$glass-background: var(--color-bg-glass);
+$glass-background-dark: rgba(65, 28, 14, 0.9);
+
+// 🎨 Status Colors
+$success-color: var(--color-success);
+$info-color: var(--color-info);
+$warning-color: var(--color-warning);
+$danger-color: var(--color-error);
+
+// 🌈 Utility Classes Generator
+@mixin apply-theme-colors {
+  .text-primary { color: var(--color-text-primary); }
+  .text-secondary { color: var(--color-text-secondary); }
+  .text-accent { color: var(--color-text-accent); }
+  .text-light { color: var(--color-text-light); }
+  .text-white { color: var(--color-text-white); }
+  
+  .bg-primary { background-color: var(--color-bg-primary); }
+  .bg-secondary { background-color: var(--color-bg-secondary); }
+  .bg-brand { background-color: var(--color-brand-primary); }
+  .bg-glass { background-color: var(--color-bg-glass); }
+  
+  .border-light { border-color: var(--color-border-light); }
+  .border-medium { border-color: var(--color-border-medium); }
+  .border-dark { border-color: var(--color-border-dark); }
+}
+
+
+
+

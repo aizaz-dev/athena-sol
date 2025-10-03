@@ -1,0 +1,27 @@
+@import "../Styles/variable.scss";
+
+.main-heading {
+  font-family: $font-sans;
+  color: $light-color;
+  font-size: 24px;
+  font-weight: normal;
+  
+  @media (min-width: 640px) {
+    font-size: 28px;
+  }
+  
+  @media (min-width: 768px) {
+    font-size: 30px;
+  }
+  
+  @media (min-width: 1024px) {
+    font-size: 36px;
+  }
+}
+
+.secondary-heading {
+  font-family: $font-sans;
+  font-size: 24px;
+  color: $light-color;
+  margin: 20px 0;
+} 

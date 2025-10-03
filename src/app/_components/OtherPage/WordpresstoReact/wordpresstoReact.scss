@@ -1,0 +1,308 @@
+.wordpress-to-react-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-family: 'Inter', sans-serif;
+  line-height: 1.7;
+
+  @media (max-width: 768px) {
+    padding: 1rem;
+  }
+}
+
+.wordpress-intro {
+  margin-bottom: 3rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+  .intro-text {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+
+    @media (max-width: 768px) {
+      font-size: 1rem;
+    }
+  }
+
+  .intro-links {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.8;
+
+    @media (max-width: 768px) {
+      font-size: 1rem;
+    }
+  }
+
+  .intro-link {
+    color: #00d4ff;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(0, 212, 255, 0.3);
+    transition: all 0.2s ease;
+
+    &:hover {
+      color: #33e0ff;
+      border-bottom-color: #00d4ff;
+    }
+  }
+}
+
+.wordpress-content {
+  .content-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 3rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+
+    @media (max-width: 768px) {
+      height: 250px;
+    }
+  }
+
+  .main-heading {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: white;
+    margin: 2rem 0 1.5rem 0;
+    line-height: 1.2;
+    background: linear-gradient(135deg, #00d4ff, #ff1493);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+
+    @media (max-width: 768px) {
+      font-size: 2rem;
+    }
+
+    @media (max-width: 480px) {
+      font-size: 1.5rem;
+    }
+  }
+
+  .section-heading {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: white;
+    margin: 2.5rem 0 1.5rem 0;
+    border-bottom: 2px solid rgba(0, 212, 255, 0.3);
+    padding-bottom: 0.5rem;
+
+    @media (max-width: 768px) {
+      font-size: 1.5rem;
+      margin: 2rem 0 1rem 0;
+    }
+
+    @media (max-width: 480px) {
+      font-size: 1.2rem;
+    }
+  }
+
+  .sub-heading {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #00d4ff;
+    margin: 1.5rem 0 1rem 0;
+
+    @media (max-width: 768px) {
+      font-size: 1.2rem;
+    }
+
+    @media (max-width: 480px) {
+      font-size: 1.1rem;
+    }
+  }
+
+  .content-text {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+
+    @media (max-width: 768px) {
+      font-size: 1rem;
+    }
+  }
+
+  .centered-text {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.8);
+    text-align: center;
+    margin: 2rem 0;
+    font-style: italic;
+    padding: 1.5rem;
+    background: rgba(0, 212, 255, 0.1);
+    border-radius: 8px;
+    border-left: 4px solid #00d4ff;
+
+    @media (max-width: 768px) {
+      font-size: 1rem;
+      padding: 1rem;
+    }
+  }
+
+  .content-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 1.5rem 0;
+
+    li {
+      position: relative;
+      padding-left: 2rem;
+      margin-bottom: 1rem;
+      color: rgba(255, 255, 255, 0.8);
+      line-height: 1.7;
+
+      &::before {
+        content: '•';
+        position: absolute;
+        left: 0;
+        color: #00d4ff;
+        font-weight: bold;
+        font-size: 1.2rem;
+      }
+
+      @media (max-width: 768px) {
+        padding-left: 1.5rem;
+        font-size: 0.95rem;
+      }
+    }
+  }
+
+  .list-strong {
+    font-weight: 600;
+    color: white;
+  }
+
+  .technical-content {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    border-left: 4px solid #00d4ff;
+
+    @media (max-width: 768px) {
+      padding: 1rem;
+    }
+
+    .subsection-heading {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #00d4ff;
+      margin: 0 0 1rem 0;
+
+      @media (max-width: 768px) {
+        font-size: 1.1rem;
+      }
+    }
+
+    p {
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 1rem;
+      line-height: 1.7;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+      margin: 1rem 0;
+
+      li {
+        position: relative;
+        padding-left: 1.5rem;
+        margin-bottom: 0.75rem;
+        color: rgba(255, 255, 255, 0.8);
+        line-height: 1.6;
+
+        &::before {
+          content: '→';
+          position: absolute;
+          left: 0;
+          color: #00d4ff;
+          font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+          font-size: 0.9rem;
+        }
+      }
+    }
+  }
+}
+
+.code-examples {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 2px solid rgba(255, 255, 255, 0.1);
+
+  .code-intro {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 1.5rem;
+    line-height: 1.7;
+    text-align: center;
+
+    @media (max-width: 768px) {
+      font-size: 1rem;
+    }
+  }
+
+  .conclusion-text {
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin: 3rem 0 2rem 0;
+    line-height: 1.8;
+    text-align: center;
+    font-weight: 500;
+    padding: 2rem;
+    background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(255, 20, 147, 0.1));
+    border-radius: 12px;
+    border: 1px solid rgba(0, 212, 255, 0.2);
+
+    @media (max-width: 768px) {
+      font-size: 1.1rem;
+      padding: 1.5rem;
+    }
+  }
+}
+
+// Responsive adjustments
+@media (max-width: 1024px) {
+  .wordpress-to-react-container {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .wordpress-intro {
+    margin-bottom: 2rem;
+  }
+
+  .wordpress-content .content-list li {
+    margin-bottom: 0.75rem;
+  }
+
+  .technical-content {
+    margin: 1.5rem 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .wordpress-to-react-container {
+    padding: 1rem;
+  }
+
+  .wordpress-content {
+    .content-list li {
+      font-size: 0.9rem;
+    }
+
+    .technical-content ul li {
+      font-size: 0.85rem;
+    }
+  }
+} 

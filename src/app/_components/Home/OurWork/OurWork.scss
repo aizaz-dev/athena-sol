@@ -1,0 +1,185 @@
+@import '../../../Styles/app.scss';
+@import '../../../Styles/media.scss';
+@import '../../../Styles/reset.scss';
+@import '../../../Styles/variable.scss';
+@import '../../../Styles/app.scss';
+
+.main_container {
+    width: 100%;
+    background: $gradient-primary;
+    position: relative;
+    overflow: hidden;
+    padding: 4rem 0;
+
+    // Beautiful animated background pattern with warm colors
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: radial-gradient(circle at 60% 40%, rgba(65, 28, 14, 0.07) 0%, transparent 50%),
+                    radial-gradient(circle at 40% 60%, rgba(139, 69, 19, 0.07) 0%, transparent 50%);
+        pointer-events: none;
+        z-index: 1;
+        animation: ourWorkBackgroundFloat 35s ease-in-out infinite;
+    }
+
+    .ourWork {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        position: relative;
+        z-index: 2;
+
+        @include laptop {
+            padding: 0 1.5rem;
+        }
+
+        @include tablet {
+            padding: 0 1rem;
+        }
+
+        @include mobile {
+            padding: 0 1rem;
+        }
+
+        .text-box {
+            text-align: center;
+            margin-bottom: 3rem;
+
+            @include tablet {
+                margin-bottom: 2.5rem;
+            }
+
+            @include mobile {
+                margin-bottom: 2rem;
+            }
+
+            p {
+                font-family: $primary-family;
+                font-size: $font-size-base;
+                color: $light-color-3;
+                max-width: 800px;
+                margin: 1.5rem auto 0;
+                line-height: $line-height-relaxed;
+                text-align: center;
+
+                @include tablet {
+                    font-size: $font-size-base-tablet;
+                    margin-top: 1rem;
+                }
+
+                @include mobile {
+                    font-size: $font-size-base-mobile;
+                    margin-top: 1rem;
+                }
+            }
+        }
+
+        .img-box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+
+            @include laptop {
+                gap: 1.5rem;
+            }
+
+            @include tablet {
+                gap: 1.5rem;
+                justify-content: center;
+            }
+
+            @include mobile {
+                gap: 1rem;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            img {
+                max-width: 300px;
+                width: 100%;
+                height: auto;
+                border-radius: 1rem;
+                box-shadow: 0 8px 25px rgba(65, 28, 14, 0.2);
+                transition: all 0.3s ease;
+                background: white;
+                padding: 1rem;
+
+                @include tablet {
+                    max-width: 250px;
+                }
+
+                @include mobile {
+                    max-width: 280px;
+                }
+
+                &:hover {
+                    transform: translateY(-5px) scale(1.02);
+                    box-shadow: 0 15px 40px rgba(65, 28, 14, 0.3);
+                }
+            }
+        }
+    }
+}
+
+// Enhanced floating animations
+@keyframes ourWorkBackgroundFloat {
+    0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    20% {
+        transform: translateY(-10px) rotate(0.2deg);
+    }
+    40% {
+        transform: translateY(5px) rotate(-0.1deg);
+    }
+    60% {
+        transform: translateY(-3px) rotate(0.1deg);
+    }
+    80% {
+        transform: translateY(8px) rotate(-0.2deg);
+    }
+}
+
+// Staggered animation for work cards
+.work-card {
+    animation: float 8s ease-in-out infinite;
+    
+    &:nth-child(1) {
+        animation-delay: 0s;
+    }
+    
+    &:nth-child(2) {
+        animation-delay: -2.67s;
+    }
+    
+    &:nth-child(3) {
+        animation-delay: -5.33s;
+    }
+    
+    &:nth-child(4) {
+        animation-delay: -1.33s;
+    }
+    
+    &:nth-child(5) {
+        animation-delay: -4s;
+    }
+    
+    &:nth-child(6) {
+        animation-delay: -6.67s;
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}

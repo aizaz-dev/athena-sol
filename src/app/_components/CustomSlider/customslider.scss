@@ -1,0 +1,145 @@
+@import "../../Styles/app.scss";
+.SimpleSlider-container {
+    width: 100%;
+    padding: 60px 0px;
+      // background-image: url(/public/feature-bg.webp);
+    background-color: $primary-color;
+    background-size: cover;
+    background-position: center;
+    padding: 80px 0px;
+  
+    .Simple-Slider {
+      max-width: 1600px;
+      margin: 0px auto;
+      padding: 0px 80px;
+      // border: 2px solid red;
+  
+      @include laptop {
+        padding: 0px 60px;
+        grid-template-columns: auto auto;
+      }
+  
+      @include xtablet {
+        padding: 0px 40px;
+        grid-template-columns: auto;
+      }
+  
+      @include mobile {
+        padding: 20px;
+      }
+  
+      .title3 {
+        color: $light-color-2;
+        font-family: $secondary-color;
+        font-size: 38px;
+  
+        @include mobile {
+          font-size: 25px;
+        }
+  
+        @include smobile {
+          font-size: 20px;
+        }
+  
+        font-weight: 500;
+        line-height: 41px;
+        margin-bottom: 10px;
+        padding-bottom: 35px;
+      }
+  
+      .ai_experince-boxes_ind {
+        transition: all 0.5s ease;
+        max-width: 1400px;
+        width: 100%;
+      //   margin: auto;
+        display: grid;
+        grid-template-columns: auto auto auto auto;
+        gap: 30px 20px;
+        margin-bottom: 30px;
+      //   border: 2px solid blueviolet;
+  
+        @include laptop {
+          padding: 0px 60px;
+          grid-template-columns: auto auto;
+        }
+  
+        @include xtablet {
+          padding: 0px 40px;
+          grid-template-columns: auto;
+        }
+  
+        @include mobile {
+          padding: 20px;
+        }
+  
+        .ai_experince_card_ind {
+          // box-shadow: $box-shadow;
+          transition: all 0.5s ease-in-out;
+          padding: 20px;
+          width: 100%;
+          // height: fit-content;
+  
+          @include tablet {
+            padding: 5px 4px 5px 4px;
+          }
+  
+          .ai-card-img_ind {
+            width: 64px;
+            height: auto;
+            margin-left: 15px;
+  
+            .img_ind {
+              width: 80%;
+              filter: hue-rotate(110deg);
+            }
+          }
+  
+          .ai-card-text_ind {
+            padding: 20px;
+          //   padding-bottom: 50px;
+  
+            .h3_ind {
+              color: $light-color;
+              font-family: $primary-family;
+              font-size: 20px;
+              font-weight: 500;
+              margin-bottom: 10px;
+  
+              @include laptop {
+                font-size: 16px;
+              }
+            }
+  
+            .p_ind {
+              color: $light-color-2;
+              font-family: $primary-family;
+              font-size: 15px;
+              font-weight: 400;
+  
+              @include laptop {
+                font-size: 12px;
+              }
+            }
+            p {
+              color: $light-color-2;
+              font-family: $primary-family;
+              font-size: 15px;
+              font-weight: 400;
+  
+              @include laptop {
+                font-size: 12px;
+              }
+            }
+            .read-more-btn{
+              color: $secondary-color;
+            }
+          }
+        }
+  
+        .ai_experince_card_ind:hover {
+          box-shadow: $box-shadow_hover;
+          border-radius: 5px 5px 5px 5px;
+        }
+      }
+    }
+  }

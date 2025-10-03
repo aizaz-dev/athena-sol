@@ -1,0 +1,51 @@
+"use client";
+import React, { useEffect } from "react";
+import Link from "next/link";
+import AOS from "aos";
+import "aos/dist/aos.css";
+import "./chromiumexcel.scss";
+
+const ChromiumExcel = () => {
+  useEffect(() => {
+    AOS.init({
+      duration: 1000,
+      offset: 200,
+    });
+  }, []);
+  return (
+    <div className="ai_deveolpment-container">
+      <div className="ai-deveolpment-items">
+        <div className="ai-deveolpment-text">
+          <div className="ai_para" data-aos="fade-up">
+            <h2>
+              Revolutionize Your Business With Our Chromium-Based Browser
+              Development Services
+            </h2>
+            <p>
+              Athena Sols is a leading development company that provides custom
+              Chromium-based browser development services. Our team of expert
+              developers utilizes a comprehensive development process to design,
+              create, deploy, and maintain customized browsers for specific
+              users and organizations. Athena Sols focuses on precisely defined
+              requirements for custom browser development, ensuring seamless
+              integration and enhanced functionality. With a growing global
+              presence, we are rapidly expanding our development services to
+              meet the diverse needs of our clients. We offer a full range of
+              development services, including responsive design, redesign, and
+              comprehensive browser development to meet the specific
+              requirements of our clients.
+            </p>
+            <Link href="/contact">
+              <button>Schedule a Demo</button>
+            </Link>
+          </div>
+          <div className="ai-deveolpment-img" data-aos="fade-down">
+            <img src="/webdevelopmet/chromium.png" alt="image" />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default ChromiumExcel;
