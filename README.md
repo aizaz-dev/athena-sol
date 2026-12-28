@@ -2,6 +2,8 @@
 
 A modern, responsive corporate website built with Next.js, showcasing Athena Sols' digital transformation services including AI development, web development, custom software solutions, and more.
 
+> This repository holds an earlier version of the [Athena Sols](https://athenasols.com) website. The current site is maintained in a separate private repository.
+
 ## 🚀 Features
 
 - **Modern Next.js Architecture**: Built with Next.js 14+ for optimal performance
